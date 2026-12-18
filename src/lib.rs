@@ -1,3 +1,4 @@
+#![allow(clippy::chunks_exact_to_as_chunks)]
 //! ms-icpr — ICertPassage (MS-ICPR) / WCCE client with an ESC1 CSR-SAN
 //! injection primitive.
 //!
