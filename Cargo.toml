@@ -7,7 +7,6 @@ repository = "https://github.com/icedracon/ms-icpr"
 authors = ["zevs"]
 description = "MS-ICPR / MS-WCCE client for AD CS enrollment with an ESC1 CSR SubjectAltName UPN-injection primitive"
 readme = "README.md"
-homepage = "https://github.com/icedracon/ms-icpr"
 documentation = "https://docs.rs/ms-icpr"
 keywords = ["active-directory", "adcs", "icpr", "esc1", "certificate"]
 categories = ["authentication", "cryptography", "network-programming"]
